@@ -1,0 +1,6 @@
+[submodule "Gestor-Server-App"]
+	path = Gestor-Server-App
+	url = https://github.com/angel-mata-wmw/Gestor-Server-App.git
+[submodule "Gestor-Mobile-App"]
+	path = Gestor-Mobile-App
+	url = https://github.com/angel-mata-wmw/Gestor-Mobile-App.git
